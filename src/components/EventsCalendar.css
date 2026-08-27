@@ -1,0 +1,69 @@
+/* .events-calendar-grid {
+    background-color: lightblue;
+
+    border-radius: 35px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+
+    padding: 25px;
+
+    width: 400px;
+    height: 345px;
+}
+
+.events-calendar-day {
+    background-color: lightcoral;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin: 5px;
+} */
+
+.events-calendar-container {
+    background-color: lightblue;
+
+    border-radius: 35px;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 25px;
+
+    width: 400px;
+    height: 345px
+}
+
+.events-calendar-month-container {
+    background-color: lightcoral;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.events-calendar-month-year {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.events-calendar-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+    flex: 1;
+}
+
+.events-calendar-day {
+    background-color: lightcoral;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    margin: 2px;
+}

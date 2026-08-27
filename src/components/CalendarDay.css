@@ -1,0 +1,13 @@
+p {
+    margin: 0;
+}
+
+.calendar-day-container {
+    background-color: lightpink;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin: 2px;
+}

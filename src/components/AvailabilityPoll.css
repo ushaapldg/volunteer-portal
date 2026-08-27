@@ -1,0 +1,16 @@
+.availability-poll-container {
+    background-color: lightblue;
+
+    padding: 7px 10px;
+}
+
+.availability-poll-calendar {
+    background-color: lightcoral;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.availability-poll-calendar-day {
+    background-color: lightgrey;
+}
